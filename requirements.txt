@@ -1,0 +1,9 @@
+streamlit-chat
+streamlit
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+PyPDF2
+pypdf
+python-docx
